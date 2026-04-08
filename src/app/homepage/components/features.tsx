@@ -22,24 +22,24 @@ const Features = () => {
 
           <div className="order-1 md:order-1 text-center">
             <h2 className="text-3xl font-light text-black sm:text-4xl lg:text-5xl">
-              FAENA RESIDENCES
+              Fauzan Shore Club
             </h2>
             <p className="mt-8 text-lg leading-relaxed text-red-600 uppercase">
-              Exquisite Residences that Redefine the Art of Living
+              Private Estate &middot; Events &middot; Experiences
             </p>
             <p className="mt-8 text-base leading-relaxed text-gray-600">
-              Discover the elegance of riverfront living. Situated along the
-              Miami River, Faena Residences Miami offers a seamless blend of
-              urban sophistication & natural beauty.
+              Fauzan Shore Club is a 23-acre luxury estate located in Wall
+              Township, New Jersey, offering a private setting for curated events,
+              retreats, brand activations, and exclusive experiences.
               <br />
               <br />
-              Just steps away from world-class restaurants, shopping, and
-              entertainment, this exclusive enclave provides residents with a
-              lifestyle of effortless luxury.
+              This 32,000+ square-foot estate features expansive indoor spaces,
+              multiple outdoor event areas, wellness facilities, and recreational
+              amenities designed for high-end private gatherings.
             </p>
 
             <a
-              href="#"
+              href="/contact-us"
               title=""
               className="inline-flex items-center justify-center px-12 py-3 uppercase mt-8 text-base text-white transition-all duration-200 bg-[#d6ac63] hover:bg-[#d6ac63]/25"
               role="button"

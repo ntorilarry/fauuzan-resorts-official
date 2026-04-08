@@ -13,9 +13,9 @@ import { Logo } from "../../public";
 import Image from "next/image";
 
 const baseNavigation = [
-  { name: "Home", href: "/home" },
+  { name: "Home", href: "/" },
   { name: "Gallery", href: "/gallery" },
-  { name: "Floor Plans", href: "/floor-plans" },
+  { name: "Event Spaces", href: "/floor-plans" },
   // { name: "Team", href: "/team" },
   { name: "Downloads", href: "/downloads" },
 ];
@@ -114,7 +114,7 @@ const Navbar = () => {
                   </div>
 
                   <div className="hidden lg:flex lg:items-center lg:justify-end lg:space-x-2">
-                    <Link href="/inquire">
+                    <Link href="/contact-us">
                       <button
                         className={`rounded-md px-8 py-3 ms-2 text-sm uppercase font-medium transition-colors ${
                           lightNavFg

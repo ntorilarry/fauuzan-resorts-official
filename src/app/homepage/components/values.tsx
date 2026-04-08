@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-const FeatureCard = ({  title, description, imgUrl }) => {
+const FeatureCard = ({ title, description, imgUrl }) => {
   return (
     <div>
       <div className="relative flex items-center justify-center mx-auto">
@@ -21,23 +21,23 @@ const FeatureCard = ({  title, description, imgUrl }) => {
 const Values = () => {
   const features = [
     {
-      title: "Culture",
+      title: "Exclusivity",
       description:
-        "Rooted in Faena’s dedication to artistic excellence, residents are immersed in a curated selection of art, music, and design, making cultural experiences a part of daily life. Site specific artworks elevate every space, ensuring that beauty and creativity are ever-present",
+        "A fully private, gated 23-acre estate offering unmatched privacy and seclusion. From the long private driveway to the expansive grounds, every detail ensures your event is entirely yours — an exclusive experience from start to finish.",
       imgUrl:
         "https://cdn.prod.website-files.com/67a24bae4b2f487fcce5db59/67a27386353f4d1c4c1a4d4d_66b51b22120c288af35213c8_culture_icon.svg",
     },
     {
-      title: "Creativity",
+      title: "Versatility",
       description:
-        "From meticulously crafted interiors to immersive cultural experiences, Faena Residences nurtures an environment that fosters creativity and exploration. Every detail is designed to inspire, encouraging residents to live an enriched and dynamic lifestyle.",
+        "Multiple indoor and outdoor event spaces including a main estate lawn, four-hole private golf course, resort-style pool terrace, grand interior hall, and lower level entertainment area — designed to host everything from intimate gatherings to large-scale celebrations.",
       imgUrl:
         "https://cdn.prod.website-files.com/67a24bae4b2f487fcce5db59/67a27386c5976a8e26123aac_66b51b22120c288af35213cb_creativity_icon.svg",
     },
     {
       title: "Wellness",
       description:
-        "Spaces thoughtfully designed to nurture mind, body, and soul. Faena Residences’ wellness offerings feature cutting-edge fitness facilities, holistic wellness treatments, and curated programs designed to enhance balance and rejuvenation.",
+        "A dedicated spa and wellness building, indoor pool, and resort-style outdoor pool offer a complete wellness experience. From spa activations and wellness retreats to relaxation between events, every space is designed to nurture mind, body, and soul.",
       imgUrl:
         "https://cdn.prod.website-files.com/67a24bae4b2f487fcce5db59/67a27386478087d2e18739dd_66b51b22120c288af35213c7_wellness_icon.svg",
     },

@@ -13,12 +13,15 @@ const Contact = () => {
         <div className="px-6 mx-auto sm:px-8 lg:px-12 max-w-7xl">
           <div className="max-w-2xl mx-auto text-center">
             <h1 className="mt-3 text-5xl text-white font-bold">
-              Request Pricing & Availability:
+              Plan Your Event at Fauzan Shore Club
             </h1>
+            <p className="mt-5 text-sm leading-6 font-normal text-white text-opacity-70">
+              Weddings, corporate retreats, brand activations, and private experiences — let us help you create something unforgettable.
+            </p>
 
-            <button className="bg-gray-50 mt-5 text-[#d6ac63]   hover:bg-gray-100  px-14 py-6 text-sm uppercase font-medium transition-colors ">
+            <a href="/contact-us" className="inline-block bg-gray-50 mt-5 text-[#d6ac63]   hover:bg-gray-100  px-14 py-6 text-sm uppercase font-medium transition-colors ">
               INQUIRE NOW
-            </button>
+            </a>
           </div>
         </div>
       </div>

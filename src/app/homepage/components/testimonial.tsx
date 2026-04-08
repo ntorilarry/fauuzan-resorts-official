@@ -3,24 +3,24 @@ import React from "react";
 const testimonials = [
   {
     id: 1,
-    name: "Rafael Viñoly Architects",
-    category: "ARCHITECTURE",
+    name: "Luxury Weddings",
+    category: "WEDDINGS & CELEBRATIONS",
     quote:
-      "Celebrated for transformative designs that shape urban environments, Rafael Viñoly’s innovative approach blends form with function to create iconic structures. His work redefines the future of cities, with landmark projects such as Tokyo International Forum and The Walkie-Talkie in London reflecting his visionary impact on modern architecture.",
+      "From multi-day wedding weekends and destination celebrations to luxury cultural weddings and intimate micro weddings, Fauzan Shore Club offers multiple ceremony and reception locations across 23 private acres — with capacity for up to 500 guests for large-format tent celebrations.",
   },
   {
     id: 2,
-    name: "Bryan O’Sullivan Studio",
-    category: "INTERIOR DESIGN",
+    name: "Private Events & Retreats",
+    category: "CORPORATE & PRIVATE",
     quote:
-      "This globally recognized studio, with headquarters in London and New York, brings an eclectic and elegant European perspective to interior design. Their projects, spanning luxury residences, hospitality, and maritime, showcase refined and livable interiors that balance modernity with warmth.",
+      "The estate provides an ideal setting for corporate retreats, private dinners, luxury retreats, and membership experiences. With indoor spaces for 150–200 guests and outdoor capacity for 300–500, every event is fully customizable within a private, gated environment.",
   },
   {
     id: 3,
-    name: "Sasaki Studio",
-    category: "LANDSCAPE ARCHITECTURE",
+    name: "Brand Partnerships",
+    category: "ACTIVATIONS & EXPERIENCES",
     quote:
-      "Sasaki is a global leader in landscape and urban planning, blending architectural design with natural environments. With offices in Boston, Denver, New York, and Shanghai, their interdisciplinary approach enhances communities worldwide through innovative, sustainable design.",
+      "Fauzan Shore Club offers brands a private luxury estate environment for immersive experiences, product launches, and experiential activations. From spa building residencies and golf course showcases to poolside lifestyle content — designed for premium storytelling and elevated engagement.",
   },
 ];
 
@@ -52,15 +52,15 @@ const TestimonialsSection = () => {
       <div className="px-4 mx-auto max-w-8xl sm:px-6 lg:px-24">
         <div className="max-w-2xl mx-auto text-center">
           <h2 className="text-3xl font-bold leading-tight text-black sm:text-4xl lg:text-5xl">
-            A Landmark Collaboration
+            Ideal Experiences
           </h2>
           <p className="text-center font-medium uppercase mx-auto mt-4 text-lg text-gray-600">
-            The Collabotary
+            Weddings &middot; Events &middot; Activations
           </p>
           <p className="max-w-2xl mx-auto mt-4 text-sm leading-relaxed text-gray-600">
-            Faena’s first standalone riverfront residence is a masterpiece of
-            innovation, blending artistic vision, cultural richness, and luxury
-            into a vertical oasis in Miami’s skyline.
+            Fauzan Shore Club is where luxury brands, discerning couples, and
+            visionary hosts create unforgettable experiences in a private estate
+            setting designed for exclusivity, creativity, and elevated engagement.
           </p>
         </div>
 

@@ -13,21 +13,21 @@ const CTA = () => {
         <div className="px-6 mx-auto sm:px-8 lg:px-12 max-w-7xl">
           <div className="max-w-2xl mx-auto text-center">
             <p className="mt-5  text-lg font-semibold text-white text-opacity-70">
-              THE NEIGHBORHOOD
+              THE LOCATION
             </p>
             <h1 className="mt-3 text-4xl text-white font-medium">
-              Life by the Miami River
+              A Destination Without the Distance
             </h1>
             <p className="mt-5  text-sm leading-6 font-normal text-white text-opacity-70">
-              Enjoy serene waterfront living with private boat rides and curated
-              shopping experiences, offering seamless access and allure of
-              Brickell City Centre. In a city embracing evolution, Faena
-              Residences Miami provides an iconic destination to relax, connect,
-              and experience.
+              Located minutes from the Jersey Shore and within easy reach of
+              New York City and Philadelphia, Fauzan Shore Club offers a rare
+              destination wedding and event feel without the need for travel.
+              Close to private airports and major transit routes, your guests
+              arrive effortlessly to an experience that feels worlds away.
             </p>
-            <button className="bg-[#d6ac63] mt-5 text-white  hover:bg-[#d6ac63]/25  px-12 py-4 text-sm uppercase font-medium transition-colors ">
+            <a href="/contact-us" className="inline-block bg-[#d6ac63] mt-5 text-white  hover:bg-[#d6ac63]/25  px-12 py-4 text-sm uppercase font-medium transition-colors ">
               INQUIRE NOW
-            </button>
+            </a>
           </div>
         </div>
       </div>

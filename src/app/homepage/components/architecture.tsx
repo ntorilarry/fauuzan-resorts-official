@@ -31,17 +31,18 @@ const Architecture = () => {
           <div className="">
             <div className="max-w-lg lg:max-w-none">
               <p className="text-2xl text-center text-gray-900 uppercase">
-                The Architecture
+                The Estate
               </p>
 
               <div className="mx-auto my-5 h-48 w-px bg-[#d6ac63]" />
 
               <h1 className="text-2xl mt-5 font-normal text-center  text-[#d6ac63]">
-                “Elegantly framing views of the city, bay, & sky, the building
-                will become an iconic part of Miami&apos;s skyline.&quot;
+                {'"'}A rare opportunity to host in a fully private luxury
+                estate setting {'\u2014'} where every detail is tailored, every space
+                is exclusive, and every celebration becomes unforgettable.{'"'}
               </h1>
               <p className="text-base mt-5 text-center font-semibold text-gray-900 uppercase">
-                rafael viñoly
+                Fauzan Shore Club
               </p>
             </div>
           </div>

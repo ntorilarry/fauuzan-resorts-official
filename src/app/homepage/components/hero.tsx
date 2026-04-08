@@ -50,18 +50,21 @@ const Hero = () => {
         </>
       )}
       <div
-        className="pointer-events-none absolute inset-0 z-1 bg-gray-900/5"
+        className="pointer-events-none absolute inset-0 z-1 bg-gray-900/30"
         aria-hidden
       />
 
-      <div className="relative z-2 mx-auto flex max-w-7xl items-center justify-center lg:justify-end px-4 sm:px-6 lg:px-8">
-        <div className=" text-center lg:max-w-xl lg:mb-36">
-          <h1 className="text-5xl font-light tracking-wide text-white sm:text-6xl lg:text-7xl ">
-            FAENA RESIDENCES
+      <div className="relative z-2 mx-auto flex h-full max-w-7xl items-center justify-center px-4 sm:px-6 lg:px-8">
+        <div className=" text-center lg:max-w-5xl ">
+          <h1 className="text-6xl font-light tracking-wide text-white sm:text-7xl lg:text-8xl ">
+            Fauzan Shore Club
           </h1>
-          <p className="max-w-3xl mx-auto my-6 text-2xl lg:text-3xl font-normal leading-7 text-white">
-            MIAMI
+          <p className="max-w-3xl mx-auto my-6 text-xl lg:text-2xl font-normal leading-7 text-white">
+            Where Luxury Meets Exclusivity
           </p>
+          {/* <p className="max-w-3xl mx-auto text-sm lg:text-base font-light text-white/70">
+            Wall Township, New Jersey &middot; 23.44 Acres &middot; 32,000+ Sq Ft Estate
+          </p> */}
           {/* <Link
               href="/contact-us"
               className="inline-flex items-center justify-center rounded-full border border-transparent bg-teal-800 px-8 py-4 text-sm font-medium text-white shadow-sm transition-all duration-200 hover:bg-teal-700"

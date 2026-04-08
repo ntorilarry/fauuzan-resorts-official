@@ -20,29 +20,21 @@ const Footer = () => {
             />
           </Link>
           <p className="text-sm  text-gray-50">
-            Rutois International Realty 9710 Stirling Rd #109 Hollywood, FL
-            33024 +1 954-665-5757
+            Fauzan Shore Club &middot; Wall Township, New Jersey
           </p>
         </div>
         <div className="mx-auto my-2 h-px w-full bg-[#d6ac63]" />
         <div className="pb-8 pt-4 ">
           <p className="text-sm mb-4 text-gray-50">
-            © 2025 Rutois International Realty. Todos los derechos reservados.
+            &copy; 2025 Fauzan Shore Club. All rights reserved.
           </p>
           <p className="text-[9px] leading-4 text-gray-100">
-            Rutois International Realty es una agencia inmobiliaria privada con
-            licencia en el estado de Florida y con sede en Miami. No es ni se
-            presenta como la desarrolladora del proyecto o proyectos presentados
-            en este ni en ninguno de sus otros sitios web o páginas de destino.
-            Rutois International Realty representa objetivamente a los
-            compradores y puede ofrecer diversos proyectos, no necesariamente el
-            que se presenta en este sitio web. Todo el material de marketing
-            aquí contenido ha sido proporcionado por la desarrolladora y Rutois
-            International Realty no se responsabiliza de ninguna inexactitud o
-            tergiversación. La información compartida en este sitio web o en
-            cualquier comunicación con compradores potenciales está sujeta a
-            cambios en cualquier momento, incluyendo, entre otros, los precios y
-            el inventario.
+            Fauzan Shore Club is a private estate venue located in Wall Township,
+            New Jersey. All event spaces, capacities, and amenities described are
+            subject to availability and may vary. Information shared on this
+            website is subject to change at any time. Images shown may represent
+            artistic renderings and may not reflect the exact current state of the
+            property.
           </p>
         </div>
       </div>

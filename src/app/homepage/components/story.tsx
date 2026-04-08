@@ -16,13 +16,13 @@ const Story = () => {
           <div className="px-6 mx-auto sm:px-8 lg:px-12 max-w-7xl">
             <div className="max-w-4xl mx-auto text-center">
               <h1 className="mt-3 text-4xl sm:text-5xl lg:text-6xl text-white font-semibold uppercase">
-                The World Is Ready For A{" "}
-                <span className="italic text-[#d6ac63]">New </span> Story
+                Create Your{" "}
+                <span className="italic text-[#d6ac63]">Unforgettable </span> Experience
               </h1>
 
-              <button className="bg-[#d6ac63] mt-8 text-white  hover:bg-[#d6ac63]/25  px-12 py-4 text-sm uppercase font-medium transition-colors ">
+              <a href="/contact-us" className="inline-block bg-[#d6ac63] mt-8 text-white  hover:bg-[#d6ac63]/25  px-12 py-4 text-sm uppercase font-medium transition-colors ">
                 INQUIRE NOW
-              </button>
+              </a>
             </div>
           </div>
         </div>
@@ -42,26 +42,24 @@ const Story = () => {
           <div className="">
             <div className="max-w-lg mx-auto lg:max-w-none">
               <h2 className="text-3xl flex justify-center text-gray-900 sm:text-4xl lg:text-5xl">
-                Where A Brand <br /> Becomes A
+                Where Luxury Becomes
               </h2>
               <h2 className="text-3xl  text-gray-900 sm:text-4xl lg:text-5xl italic text-center">
-                District
+                A Destination
               </h2>
 
               <blockquote className="mt-4 lg:mt-6">
                 <p className="text-sm font-normal leading-6 text-gray-700">
-                  Faena is more than a brand. Wherever Faena builds, entire
-                  neighborhoods evolve. What was once an overlooked stretch of
-                  Miami Beach is now one of the most prestigious and valuable
-                  enclaves in the world, known globally as the Faena District.
-                  Through visionary architecture, museum-caliber art,
-                  world-class hospitality, and curated cultural programming,
-                  Faena doesn’t follow luxury, it creates it.
+                  Fauzan Shore Club is designed as a private estate destination
+                  for curated luxury experiences, exclusive gatherings, and
+                  premium event programming. From multi-day wedding weekends and
+                  corporate retreats to brand activations and wellness events,
+                  every space has been crafted for elevated engagement.
                   <br />
                   <br />
-                 <span className="italic font-semibold">Owning at The Faena</span>  means being part of a movement that
-                  reshapes communities, elevates value, and leaves a lasting
-                  legacy.
+                 <span className="italic font-semibold">Hosting at Fauzan Shore Club</span> means offering your guests
+                  an experience that reshapes expectations, elevates every moment,
+                  and leaves a lasting impression.
                 </p>
               </blockquote>
             </div>

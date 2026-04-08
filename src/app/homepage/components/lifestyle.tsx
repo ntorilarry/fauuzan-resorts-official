@@ -20,21 +20,21 @@ const Lifestyle = () => {
             <div className="">
               <div className="max-w-lg lg:max-w-none">
                 <h2 className="text-3xl text-center text-gray-900 sm:text-4xl lg:text-5xl">
-                  Over 100,000 Square Feet of Lifestyle{" "}
+                  32,000+ Sq Ft of Estate{" "}
                   <span className="italic"> Amenities</span>
                 </h2>
 
                 <blockquote className="mt-4 lg:mt-6">
                   <p className="text-sm font-normal text-center leading-6 text-gray-700">
-                    Suspended 700 feet above the Miami River, the Sky Bridge
-                    spans three levels and a rooftop, unlocking over 100,000
-                    square feet of elevated amenities designed for both serenity
-                    and celebration.
+                    From a four-hole private golf course and resort-style pool
+                    terrace to tennis, basketball, and multi-sport courts, every
+                    corner of the estate is designed for recreation and
+                    celebration.
                     <br />
                     <br />
-                    From rooftop pools and panoramic cabanas to lounges, dining
-                    experiences, music, and creative spaces, every detail is
-                    curated to bring residents together in unforgettable ways.
+                    Equestrian facilities, expansive open grounds, an indoor pool
+                    and wellness spa, and a lower level entertainment space with
+                    nightclub ensure an unmatched experience for every occasion.
                   </p>
                 </blockquote>
               </div>
@@ -43,7 +43,7 @@ const Lifestyle = () => {
           <div className="max-w-5xl mt-10 px-4 mx-auto sm:px-6 lg:px-8">
             <div className="text-center">
               <h2 className="text-2xl font-medium text-gray-900">
-                Faena Has Been Awarded, Published, And Mentioned By:
+                Trusted By Leading Brands And Partners:
               </h2>
             </div>
 
