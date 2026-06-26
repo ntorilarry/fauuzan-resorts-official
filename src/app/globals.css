@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "swiper/css";
 
 @font-face {
   font-family: "Chronicle Display Roman";
@@ -37,4 +38,16 @@ h4,
 h5,
 h6 {
   font-family: var(--font-heading);
+}
+
+/* Below `sm`, the navbar uses `position: fixed`, which is positioned
+   relative to the layout viewport. Any stray horizontal overflow widens
+   that layout viewport beyond the visible screen, pushing fixed content
+   off-screen. Clip it here, scoped below `sm` so `sticky` at `sm:` and up
+   is unaffected (overflow on html/body disables sticky for descendants). */
+@media (max-width: 39.9375rem) {
+  html,
+  body {
+    overflow-x: hidden;
+  }
 }

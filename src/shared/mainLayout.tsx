@@ -7,7 +7,7 @@ const MainLayout = ({ children }: { children: React.ReactNode }) => {
   return (
     <div>
       <Navbar />
-      <div>{children}</div>
+      <div className="min-h-screen bg-[#F3EEE7]">{children}</div>
       <Footer />
     </div>
   );

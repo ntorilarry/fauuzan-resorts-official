@@ -2,7 +2,6 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { Logo } from "../../public";
 
 const Footer = () => {
   return (
@@ -11,7 +10,7 @@ const Footer = () => {
         <div className="flex items-center justify-between py-2 gap-2">
           <Link href="/" className="flex items-center gap-2">
             <Image
-              src={Logo}
+              src="/logo/logo_main_dark.png"
               alt="FauzanResort Logo"
               width={100}
               height={100}
@@ -29,12 +28,12 @@ const Footer = () => {
             &copy; 2025 Fauzan Shore Club. All rights reserved.
           </p>
           <p className="text-[9px] leading-4 text-gray-100">
-            Fauzan Shore Club is a private estate venue located in Wall Township,
-            New Jersey. All event spaces, capacities, and amenities described are
-            subject to availability and may vary. Information shared on this
-            website is subject to change at any time. Images shown may represent
-            artistic renderings and may not reflect the exact current state of the
-            property.
+            Fauzan Shore Club is a private estate venue located in Wall
+            Township, New Jersey. All event spaces, capacities, and amenities
+            described are subject to availability and may vary. Information
+            shared on this website is subject to change at any time. Images
+            shown may represent artistic renderings and may not reflect the
+            exact current state of the property.
           </p>
         </div>
       </div>

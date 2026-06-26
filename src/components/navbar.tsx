@@ -1,186 +1,106 @@
 "use client";
 
-import { useState, useEffect } from "react";
-import {
-  Disclosure,
-  DisclosureButton,
-  DisclosurePanel,
-} from "@headlessui/react";
-import { HiMenu, HiX } from "react-icons/hi";
+import { useEffect, useRef, useState } from "react";
+import { AnimatePresence } from "framer-motion";
 import Link from "next/link";
-import { usePathname } from "next/navigation";
-import { Logo } from "../../public";
 import Image from "next/image";
-
-const baseNavigation = [
-  { name: "Home", href: "/" },
-  { name: "Gallery", href: "/gallery" },
-  { name: "Event Spaces", href: "/floor-plans" },
-  // { name: "Team", href: "/team" },
-  { name: "Downloads", href: "/downloads" },
-];
-
-const navigation = baseNavigation.filter(
-  (item, index, arr) =>
-    item.name !== "Resources" &&
-    arr.findIndex((candidate) => candidate.name === item.name) === index,
-);
-
-const SCROLL_THRESHOLD = 0;
-
-const WHITE_NAV_PATHS = new Set([
-  "/inquire",
-  "/gallery",
-  "/floor-plans",
-  "/team",
-  "/downloads",
-]);
+import MenuOverlay from "./menu-overlay";
+import { CiMenuBurger, CiSearch } from "react-icons/ci";
 
 const Navbar = () => {
-  const pathname = usePathname();
-  const [hasScrolled, setHasScrolled] = useState(false);
-
-  const isActive = (href: string) => {
-    const [pathOnly] = href.split("#");
-    if (href === "#") return false;
-    if (pathOnly === "/home") {
-      return pathname === "/" || pathname === "/home";
-    }
-    return pathname === pathOnly;
-  };
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const headerRef = useRef<HTMLElement>(null);
+  const [headerHeight, setHeaderHeight] = useState(0);
 
   useEffect(() => {
-    const handleScroll = () => {
-      setHasScrolled(window.scrollY > SCROLL_THRESHOLD);
+    document.body.style.overflow = isMenuOpen ? "hidden" : "";
+    return () => {
+      document.body.style.overflow = "";
     };
+  }, [isMenuOpen]);
 
-    if (typeof window !== "undefined") {
-      window.addEventListener("scroll", handleScroll, { passive: true });
-      return () => window.removeEventListener("scroll", handleScroll);
-    }
+  // Mobile browsers can pop a `sticky` header out of view while their
+  // address bar collapses/expands on scroll. Pinning it with `fixed` on
+  // mobile avoids that, so we measure its height to reserve the space
+  // it would otherwise occupy in the document flow.
+  useEffect(() => {
+    const header = headerRef.current;
+    if (!header) return;
+
+    const updateHeight = () => setHeaderHeight(header.offsetHeight);
+    updateHeight();
+
+    const observer = new ResizeObserver(updateHeight);
+    observer.observe(header);
+    return () => observer.disconnect();
   }, []);
 
-  const useWhiteNavBg = WHITE_NAV_PATHS.has(pathname);
-  const overHero = !hasScrolled;
-  const lightNavFg = overHero && !useWhiteNavBg;
-
-  const headerBg =
-    useWhiteNavBg || hasScrolled ? "bg-white shadow-sm" : "bg-transparent";
-
   return (
-    <header
-      className={`fixed top-0 inset-x-0 z-50 w-full transition-transform duration-300 ease-in-out ${
-        hasScrolled ? "translate-y-0" : "-translate-y-full"
-      } ${headerBg}`}
-    >
-      <Disclosure>
-        {({ open }: { open: boolean }) => (
-          <>
-            <nav className=" relative max-w-8xl w-full sm:mx-auto">
-              <div className="px-4 sm:px-6 lg:px-8">
-                <div className="relative flex items-center justify-between py-4 lg:grid lg:grid-cols-3 lg:items-center">
-                  <Link href="/" className="flex items-center gap-2">
-                    <Image
-                      src={Logo}
-                      alt="FauzanResort Logo"
-                      width={100}
-                      height={100}
-                      loading="eager"
-                      className="h-auto w-24 object-contain"
-                    />
-                  </Link>
+    <>
+      <header
+        ref={headerRef}
+        className="fixed top-0 inset-x-0 z-50 w-full bg-[#F3EEE7] will-change-transform sm:sticky sm:will-change-auto"
+      >
+        <div className="relative mx-auto flex max-w-8xl items-center justify-between px-4 py-5 sm:px-6 lg:px-10">
+          <div className="flex items-center gap-6">
+            <button
+              type="button"
+              onClick={() => setIsMenuOpen(true)}
+              className="flex items-center gap-6 cursor-pointer text-neutral-800 hover:text-neutral-600"
+            >
+              <CiMenuBurger className="h-5 w-5" />
+              <span className="hidden text-sm tracking-wider font-medium sm:inline">
+                Menu
+              </span>
+            </button>
+            <button
+              type="button"
+              aria-label="Search"
+              className="hidden text-neutral-800 hover:text-neutral-600 sm:inline-flex"
+            >
+              <CiSearch className="h-5 w-5" />
+            </button>
+          </div>
 
-                  <div className="hidden lg:flex lg:justify-center lg:items-center lg:space-x-4 lg:justify-self-center">
-                    {navigation.map((item) => {
-                      const active = isActive(item.href);
-                      return (
-                        <Link
-                          key={`${item.href}-desktop`}
-                          href={item.href}
-                          className={`px-2 py-2 text-sm font-medium uppercase tracking-tighter transition-colors ${
-                            lightNavFg
-                              ? active
-                                ? "font-medium text-[#d6ac63]"
-                                : "text-white/85 hover:text-white"
-                              : active
-                                ? "font-medium text-[#d6ac63]"
-                                : "text-gray-800 hover:text-gray-700"
-                          }`}
-                        >
-                          {item.name}
-                        </Link>
-                      );
-                    })}
-                  </div>
+          <Link href="/" className="absolute left-1/2 -translate-x-1/2">
+            <Image
+              src="/logo/logo_main_dark.png"
+              alt="Fauzan Shore Club Logo"
+              width={100}
+              height={100}
+              loading="eager"
+              className=" h-12 lg:h-16 w-auto object-contain"
+            />
+          </Link>
 
-                  <div className="hidden lg:flex lg:items-center lg:justify-end lg:space-x-2">
-                    <Link href="/contact-us">
-                      <button
-                        className={`rounded-md px-8 py-3 ms-2 text-sm uppercase font-medium transition-colors ${
-                          lightNavFg
-                            ? "bg-[#d6ac63] text-white  hover:bg-[#d6ac63]/25"
-                            : "bg-[#d6ac63] text-white hover:bg-[#d6ac63]/50"
-                        }`}
-                      >
-                        Contact Us
-                      </button>
-                    </Link>
-                  </div>
+          <div className="flex items-center gap-6">
+            <button
+              type="button"
+              aria-label="Search"
+              className="inline-flex text-neutral-800 hover:text-neutral-600 sm:hidden"
+            >
+              <CiSearch className="h-5 w-5" />
+            </button>
+            <button
+              type="button"
+              className="hidden text-sm text-neutral-800 underline tracking-wider underline-offset-10 hover:text-neutral-600 sm:inline-block"
+            >
+              English
+            </button>
+            <Link href="/contact-us" className="hidden sm:inline-flex">
+              <button className="inline-flex items-center tracking-wider cursor-pointer bg-[#313131] px-8 py-2.5 text-sm font-medium text-white transition-colors hover:bg-neutral-800">
+                Reserve
+              </button>
+            </Link>
+          </div>
+        </div>
 
-                  <div className="lg:hidden">
-                    <DisclosureButton
-                      className={`inline-flex items-center justify-center rounded-full p-2 transition-colors ${
-                        lightNavFg
-                          ? "text-white hover:bg-white/15"
-                          : "text-neutral-500 hover:bg-neutral-200 hover:text-[#000626]/90"
-                      }`}
-                    >
-                      {open ? (
-                        <HiX className="h-6 w-6" />
-                      ) : (
-                        <HiMenu className="h-6 w-6" />
-                      )}
-                    </DisclosureButton>
-                  </div>
-                </div>
-              </div>
-
-              {/* Mobile Navigation */}
-              <DisclosurePanel className="lg:hidden">
-                <div
-                  className={`space-y-1 border-t px-2 pb-3 pt-2 backdrop-blur-sm ${
-                    useWhiteNavBg
-                      ? "border-neutral-200 bg-white/95"
-                      : "border-neutral-200 bg-white/95"
-                  }`}
-                >
-                  {navigation.map((item) => {
-                    const active = isActive(item.href);
-                    return (
-                      <Link
-                        key={`${item.href}-mobile`}
-                        href={item.href}
-                        className={`block rounded-md px-3 uppercase py-2 text-sm transition-colors ${
-                          useWhiteNavBg
-                            ? active
-                              ? "bg-neutral-100 font-bold text-[#d6ac63]"
-                              : "font-medium text-[#000626]/60 hover:text-[#000626]/90"
-                            : active
-                              ? "bg-neutral-100 font-bold text-[#d6ac63]"
-                              : "font-medium text-[#000626]/60 hover:text-[#000626]/90"
-                        }`}
-                      >
-                        {item.name}
-                      </Link>
-                    );
-                  })}
-                </div>
-              </DisclosurePanel>
-            </nav>
-          </>
-        )}
-      </Disclosure>
-    </header>
+        <AnimatePresence>
+          {isMenuOpen && <MenuOverlay onClose={() => setIsMenuOpen(false)} />}
+        </AnimatePresence>
+      </header>
+      <div aria-hidden style={{ height: headerHeight }} className="sm:hidden" />
+    </>
   );
 };
 

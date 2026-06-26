@@ -1,56 +1,82 @@
-import Image from "next/image";
+"use client";
 
-const FeatureCard = ({ title, description, imgUrl }) => {
-  return (
-    <div>
-      <div className="relative flex items-center justify-center mx-auto">
-        <Image
-          className="absolute w-20 h-20"
-          src={imgUrl}
-          alt={title}
-          width={100}
-          height={100}
-        />
-      </div>
-      <h3 className="mt-14 text-3xl  text-black">{title}</h3>
-      <p className="mt-4 text-sm text-gray-600">{description}</p>
-    </div>
-  );
-};
+import Image from "next/image";
+import { Swiper, SwiperSlide } from "swiper/react";
+
+const experiences = [
+  {
+    category: "Weddings & Celebrations",
+    title: "Multi-Day Wedding Weekends",
+    description:
+      "From destination celebrations to luxury cultural weddings, host across 23 private acres with capacity for up to 500 guests.",
+    image:
+      "https://cdn.prod.website-files.com/67a24bae4b2f487fcce5db59/699b7b70db0af633bc5e29b1_Faena%20Residences%20Miami_Pistil-p-2000.jpg",
+    href: "/contact-us",
+  },
+  {
+    category: "Corporate & Private",
+    title: "Retreats & Private Dinners",
+    description:
+      "Indoor spaces for 150–200 guests and outdoor capacity for 300–500, fully customizable within a private, gated environment.",
+    image:
+      "https://cdn.prod.website-files.com/67a24bae4b2f487fcce5db59/68222acffed1e779141d165e_dining%20outside.webp",
+    href: "/contact-us",
+  },
+  {
+    category: "Activations & Experiences",
+    title: "Brand Partnerships",
+    description:
+      "A private luxury estate environment for immersive experiences, product launches, and experiential activations.",
+    image:
+      "https://cdn.prod.website-files.com/67a24bae4b2f487fcce5db59/6979327a30ea3a52c606eb41_Faena%20Residences%20Miami_Terrace_Day-p-1600.jpg",
+    href: "/contact-us",
+  },
+];
 
 const Values = () => {
-  const features = [
-    {
-      title: "Exclusivity",
-      description:
-        "A fully private, gated 23-acre estate offering unmatched privacy and seclusion. From the long private driveway to the expansive grounds, every detail ensures your event is entirely yours — an exclusive experience from start to finish.",
-      imgUrl:
-        "https://cdn.prod.website-files.com/67a24bae4b2f487fcce5db59/67a27386353f4d1c4c1a4d4d_66b51b22120c288af35213c8_culture_icon.svg",
-    },
-    {
-      title: "Versatility",
-      description:
-        "Multiple indoor and outdoor event spaces including a main estate lawn, four-hole private golf course, resort-style pool terrace, grand interior hall, and lower level entertainment area — designed to host everything from intimate gatherings to large-scale celebrations.",
-      imgUrl:
-        "https://cdn.prod.website-files.com/67a24bae4b2f487fcce5db59/67a27386c5976a8e26123aac_66b51b22120c288af35213cb_creativity_icon.svg",
-    },
-    {
-      title: "Wellness",
-      description:
-        "A dedicated spa and wellness building, indoor pool, and resort-style outdoor pool offer a complete wellness experience. From spa activations and wellness retreats to relaxation between events, every space is designed to nurture mind, body, and soul.",
-      imgUrl:
-        "https://cdn.prod.website-files.com/67a24bae4b2f487fcce5db59/67a27386478087d2e18739dd_66b51b22120c288af35213c7_wellness_icon.svg",
-    },
-  ];
-
   return (
-    <section className="py-10 bg-white sm:py-16 lg:py-24">
-      <div className="px-4 mx-auto max-w-8xl sm:px-6 lg:px-24">
-        <div className="grid grid-cols-1 gap-12 text-center sm:grid-cols-2 md:grid-cols-3 lg:gap-y-16">
-          {features.map((feature, index) => (
-            <FeatureCard key={index} {...feature} />
-          ))}
+    <section className=" py-20 lg:py-32">
+      <div className="flex flex-col gap-12 px-4 sm:px-6 lg:flex-row lg:gap-20 lg:px-10">
+        <div className="shrink-0 lg:w-80 xl:w-96 ">
+          <h2 className="text-3xl font-light text-black">
+            Seasonal Experiences
+          </h2>
+          <h3 className="mt-6 text-sm tracking-wider leading-relaxed text-gray-600">
+            Across the Fauzan estate, discover curated experiences that
+            provide an authentic connection to the property.
+          </h3>
         </div>
+
+        <Swiper slidesPerView="auto" spaceBetween={48} className="min-w-0 flex-1">
+          {experiences.map((item) => (
+            <SwiperSlide key={item.title} className="!w-72 sm:!w-80 lg:!w-96">
+              <div className="relative aspect-square w-full overflow-hidden">
+                <Image
+                  className="object-cover"
+                  src={item.image}
+                  alt=""
+                  fill
+                  sizes="(min-width: 1024px) 24rem, 80vw"
+                />
+              </div>
+              <p className="mt-6 text-xs uppercase tracking-widest text-gray-500">
+                {item.category}
+              </p>
+              <h3 className="mt-2 text-lg tracking-widest font-light text-black">
+                {item.title}
+              </h3>
+              <h3 className="mt-3 text-sm tracking-wider leading-relaxed text-gray-600">
+                {item.description}
+              </h3>
+              <a
+                href={item.href}
+                className="mt-4 inline-block text-sm text-neutral-800 underline underline-offset-4 hover:text-neutral-600"
+              >
+                Discover more
+              </a>
+            </SwiperSlide>
+          ))}
+        </Swiper>
       </div>
     </section>
   );
