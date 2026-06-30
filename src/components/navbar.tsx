@@ -64,7 +64,7 @@ const Navbar = () => {
 
           <Link href="/" className="absolute left-1/2 -translate-x-1/2">
             <Image
-              src="/logo/logo_main_dark.png"
+              src="/logo/logo_main.png"
               alt="Fauzan Shore Club Logo"
               width={100}
               height={100}
@@ -81,24 +81,18 @@ const Navbar = () => {
             >
               <CiSearch className="h-5 w-5" />
             </button>
-            <button
-              type="button"
-              className="hidden text-sm text-neutral-800 underline tracking-wider underline-offset-10 hover:text-neutral-600 sm:inline-block"
-            >
-              English
-            </button>
-            <Link href="/contact-us" className="hidden sm:inline-flex">
-              <button className="inline-flex items-center tracking-wider cursor-pointer bg-[#313131] px-8 py-2.5 text-sm font-medium text-white transition-colors hover:bg-neutral-800">
+       
+            <Link href="/reserve" className="hidden sm:inline-flex">
+              <button className="inline-flex items-center tracking-wider cursor-pointer bg-[#D6AC63] px-8 py-2.5 text-sm font-medium text-white transition-colors hover:bg-neutral-800">
                 Reserve
               </button>
             </Link>
           </div>
         </div>
-
-        <AnimatePresence>
-          {isMenuOpen && <MenuOverlay onClose={() => setIsMenuOpen(false)} />}
-        </AnimatePresence>
       </header>
+      <AnimatePresence>
+        {isMenuOpen && <MenuOverlay onClose={() => setIsMenuOpen(false)} />}
+      </AnimatePresence>
       <div aria-hidden style={{ height: headerHeight }} className="sm:hidden" />
     </>
   );

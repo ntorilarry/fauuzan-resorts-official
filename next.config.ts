@@ -11,26 +11,17 @@ const nextConfig: NextConfig = {
       {
         protocol: "https",
         hostname: "cdn.prod.website-files.com",
+        pathname: "/**",
       },
       {
         protocol: "https",
-        hostname: "preline.co",
+        hostname: "res.cloudinary.com",
+        pathname: "/**",
       },
       {
         protocol: "https",
         hostname: "images.unsplash.com",
-      },
-      {
-        protocol: "https",
-        hostname: "plus.unsplash.com",
-      },
-      {
-        protocol: "https",
-        hostname: "readymadeui.com",
-      },
-       {
-        protocol: "https",
-        hostname: "cdn.rareblocks.xyz",
+        pathname: "/**",
       },
     ],
   },

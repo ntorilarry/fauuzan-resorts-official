@@ -1,34 +1,43 @@
+@import url("https://api.fontshare.com/v2/css?f[]=satoshi@300,301,400,401,500,501,700,701,900,901,1,2&display=swap");
 @import "tailwindcss";
 @import "swiper/css";
 
 @font-face {
-  font-family: "Chronicle Display Roman";
-  src: url("/fonts/chronicleDisplayFont/Chronicle Display Roman.otf")
-    format("opentype");
+  font-family: "Mrs Eaves";
+  src: url("/fonts/mrs-eaves-font/Mrs Eaves OT Roman.ttf") format("truetype");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: "Gotham Book";
-  src: url("/fonts/gothamBook/Gotham Book.otf") format("opentype");
+  font-family: "Mrs Eaves";
+  src: url("/fonts/mrs-eaves-font/Mrs Eaves OT Italic.ttf") format("truetype");
   font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Mrs Eaves";
+  src: url("/fonts/mrs-eaves-font/MrsEavesOT-Bold.ttf") format("truetype");
+  font-weight: 700;
   font-style: normal;
   font-display: swap;
 }
 
 :root {
-  --font-heading: "Chronicle Display Roman", Georgia, serif;
-  --font-subtext: "Gotham Book", "Helvetica Neue", Arial, sans-serif;
+  --font-heading: "Mrs Eaves", Georgia, serif;
+  --font-satoshi: "Satoshi", "Helvetica Neue", Arial, sans-serif;
 }
 
 html {
-  font-family: var(--font-subtext);
+  font-family: var(--font-satoshi);
+  scroll-behavior: smooth;
 }
 
 body {
-  font-family: var(--font-subtext);
+  font-family: var(--font-satoshi);
 }
 
 h1,

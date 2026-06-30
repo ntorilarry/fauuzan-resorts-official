@@ -1,7 +1,7 @@
 "use client";
 
 
-import Homepage from "./homepage/page";
+import Homepage from "./home/page";
 
 const Home = () => {
   return (
