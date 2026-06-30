@@ -7,7 +7,7 @@ const cards = [
     title: "Fauzan Jersey Riviera",
     description:
       "An intimate shoreline sanctuary where transformative luxury meets the timeless rhythm of the Atlantic. Curated residences, signature dining, and a private beach club await.",
-    href: "/floor-plans",
+    href: "/fauzan-jersey-riviera",
     image:
       "https://res.cloudinary.com/djmddrfv2/image/upload/v1780096425/804eb77a-3243-4693-8bac-b4c6e3ead3d3_es3jx7.jpg",
   },
@@ -16,7 +16,7 @@ const cards = [
     title: "Fauzan Country Club",
     description:
       "A private retreat for those who appreciate the finer rhythms of life. Championship grounds, signature dining, and an elevated members' lifestyle — built around community and discretion.",
-    href: "/floor-plans",
+    href: "/fauzan-country-club",
     image:
       "https://res.cloudinary.com/djmddrfv2/image/upload/v1780096425/e515bb80-bd56-4df4-b620-3fb5eb36c4b1_zm3ry0.jpg",
   },
@@ -25,7 +25,7 @@ const cards = [
     title: "Signature Experiences",
     description:
       "From bespoke weddings to brand activations, every occasion is elevated within the private grounds of the Fauzan estate.",
-    href: "/contact-us",
+    href: "/exclusive-offers",
     image:
       "https://cdn.prod.website-files.com/67a24bae4b2f487fcce5db59/699b7b70db0af633bc5e29b1_Faena%20Residences%20Miami_Pistil-p-2000.jpg",
   },
@@ -44,7 +44,7 @@ const Showcase = () => {
             <Link
               key={card.label}
               href={card.href}
-              className="group relative block aspect-[2/3] overflow-hidden"
+              className="group relative block aspect-2/3 overflow-hidden"
             >
               <Image
                 src={card.image}
@@ -54,7 +54,7 @@ const Showcase = () => {
                 sizes="(min-width: 640px) 33vw, 100vw"
               />
 
-              <div className="absolute inset-x-0 bottom-0 h-2/3 bg-gradient-to-t from-black/80 via-black/40 to-transparent" />
+              <div className="absolute inset-x-0 bottom-0 h-2/3 bg-linear-to-t from-black/80 via-black/40 to-transparent" />
 
               <div className="absolute inset-x-0 bottom-0 px-6 pb-8">
                 <p className="mb-2 text-xs uppercase tracking-widest text-white/70">

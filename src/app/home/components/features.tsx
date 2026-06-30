@@ -11,7 +11,7 @@ const Features = () => {
           Moments of Transformation
         </h2>
         <a
-          href="/contact-us"
+          href="/about"
           className="mt-4 inline-block text-sm text-neutral-800 underline underline-offset-4 hover:text-neutral-600"
         >
           Discover more
@@ -40,7 +40,7 @@ const Features = () => {
               events, retreats, brand activations, and exclusive experiences.
             </h3>
             <a
-              href="/contact-us"
+              href="/about"
               className="mt-4 inline-block text-sm text-neutral-800 underline underline-offset-4 hover:text-neutral-600"
             >
               Discover more

@@ -13,7 +13,7 @@ const experiences = [
       "From destination celebrations to luxury cultural weddings, host across 23 private acres with capacity for up to 500 guests.",
     image:
       "https://cdn.prod.website-files.com/67a24bae4b2f487fcce5db59/699b7b70db0af633bc5e29b1_Faena%20Residences%20Miami_Pistil-p-2000.jpg",
-    href: "/contact-us",
+    href: "/wedding-celebration",
   },
   {
     category: "Corporate & Private",
@@ -22,7 +22,7 @@ const experiences = [
       "Indoor spaces for 150–200 guests and outdoor capacity for 300–500, fully customizable within a private, gated environment.",
     image:
       "https://cdn.prod.website-files.com/67a24bae4b2f487fcce5db59/68222acffed1e779141d165e_dining%20outside.webp",
-    href: "/contact-us",
+    href: "/corporate-retreat",
   },
   {
     category: "Activations & Experiences",
@@ -31,7 +31,7 @@ const experiences = [
       "A private luxury estate environment for immersive experiences, product launches, and experiential activations.",
     image:
       "https://cdn.prod.website-files.com/67a24bae4b2f487fcce5db59/6979327a30ea3a52c606eb41_Faena%20Residences%20Miami_Terrace_Day-p-1600.jpg",
-    href: "/contact-us",
+    href: "/brand-collaboration-activation",
   },
 ];
 
